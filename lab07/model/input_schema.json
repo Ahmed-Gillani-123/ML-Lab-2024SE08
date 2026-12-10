@@ -1,0 +1,40 @@
+{
+  "required": [
+    "model",
+    "year",
+    "km",
+    "fuel"
+  ],
+  "fields": {
+    "model": {
+      "type": "string",
+      "choices": [
+        "Alto",
+        "City IVTEC",
+        "Civic",
+        "Corolla GLI",
+        "Cultus VXR",
+        "Mehran VXR"
+      ]
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2005,
+      "maximum": 2018
+    },
+    "km": {
+      "type": "number",
+      "minimum": 1000,
+      "maximum": 300000
+    },
+    "fuel": {
+      "type": "string",
+      "choices": [
+        "Petrol",
+        "CNG"
+      ]
+    }
+  },
+  "target": "estimated_price_lakh",
+  "currency": "PKR"
+}

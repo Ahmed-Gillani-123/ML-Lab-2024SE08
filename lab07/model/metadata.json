@@ -1,0 +1,46 @@
+{
+  "model_name": "Pakistan Used Cars Multiple Linear Regression",
+  "algorithm": "scikit-learn LinearRegression",
+  "target": "Price in lakh PKR (1 lakh = 100,000 PKR)",
+  "source": "pakistan_used_cars_clean.csv supplied with Lab 06",
+  "reference_year_for_age": 2020,
+  "filters": {
+    "models": [
+      "Mehran VXR",
+      "Alto",
+      "Cultus VXR",
+      "City IVTEC",
+      "Civic VTi Oriel Prosmatec",
+      "Corolla GLI"
+    ],
+    "transaction_type": "Cash",
+    "year": [
+      2005,
+      2018
+    ],
+    "fuel": [
+      "Petrol",
+      "CNG"
+    ],
+    "price_lakh": [
+      1,
+      40
+    ],
+    "km_driven": [
+      1000,
+      300000
+    ]
+  },
+  "features": [
+    "Age",
+    "KM_k",
+    "CNG",
+    "Model_City IVTEC",
+    "Model_Civic",
+    "Model_Corolla GLI",
+    "Model_Cultus VXR",
+    "Model_Mehran VXR"
+  ],
+  "baseline_model": "Alto",
+  "created_by_script": "api/train.py"
+}

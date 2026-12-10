@@ -1,0 +1,32 @@
+{
+  "dataset_rows": 20484,
+  "filtered_six_car_rows": 3828,
+  "train_rows": 3062,
+  "test_rows": 766,
+  "feature_count": 8,
+  "features": [
+    "Age",
+    "KM_k",
+    "CNG",
+    "Model_City IVTEC",
+    "Model_Civic",
+    "Model_Corolla GLI",
+    "Model_Cultus VXR",
+    "Model_Mehran VXR"
+  ],
+  "multiple_linear_regression": {
+    "test_mae_lakh": 1.2432408593202764,
+    "test_rmse_lakh": 1.8308855534667843,
+    "test_r2": 0.8972294051164721
+  },
+  "age_only_baseline": {
+    "test_mae_lakh": 3.0805084416861623,
+    "test_rmse_lakh": 3.8780336288099932,
+    "test_r2": 0.5389270794996455
+  },
+  "reference_year_for_age": 2020,
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  }
+}

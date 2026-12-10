@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pakistan Used Car Price Estimator</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header><p class="eyebrow">MACHINE LEARNING LAB · LAB 06</p>
+      <h1>Pakistan Used Car Price Estimator</h1>
+      <p class="intro">Estimate a used car's price using the saved multiple linear regression model.</p>
+    </header>
+    <section class="panel">
+      <form id="car-form">
+        <label>Car model<select id="model" required></select></label>
+        <div class="two">
+          <label>Model year<input id="year" type="number" min="2005" max="2018" value="2016" required></label>
+          <label>Mileage (km)<input id="km" type="number" min="1000" max="300000" step="1000" value="60000" required></label>
+        </div>
+        <label>Fuel type<select id="fuel" required></select></label>
+        <button id="submit" type="submit">Estimate price</button>
+      </form>
+      <div id="status" role="status" aria-live="polite"></div>
+      <section id="result" class="result" hidden>
+        <p class="eyebrow">MODEL ESTIMATE</p><div id="price" class="price"></div>
+        <p id="detail"></p><p id="warning" class="warning"></p>
+      </section>
+    </section>
+    <footer><span>Model trained on supplied Pakistan used-car listings.</span><span>Educational use · Not a market guarantee</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
